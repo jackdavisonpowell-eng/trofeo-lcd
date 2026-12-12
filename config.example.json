@@ -1,0 +1,44 @@
+{
+  "interval_s": 1.0,
+  "orientation": 0,
+  "jpeg_quality": 90,
+  "msr_module": "IntelMSR.bin",
+  "background": "themes/my-theme/00.png",
+  "mask": "themes/my-theme/01.png",
+  "elements": [
+    {
+      "text": "CPU",
+      "x": 840,
+      "y": 55,
+      "font": "C:/Windows/Fonts/msyhbd.ttc",
+      "size_pt": 56.25,
+      "color": "#ffffff"
+    },
+    {
+      "metric": "cpu_temp",
+      "format": "{:.0f}℃",
+      "x": 1030,
+      "y": 55,
+      "font": "C:/Windows/Fonts/msyhbd.ttc",
+      "size_pt": 56.25,
+      "color": "#ffffff"
+    },
+    {
+      "text": "GPU",
+      "x": 840,
+      "y": 405,
+      "font": "C:/Windows/Fonts/msyhbd.ttc",
+      "size_pt": 56.25,
+      "color": "#ffffff"
+    },
+    {
+      "metric": "gpu_temp",
+      "format": "{:.0f}℃",
+      "x": 1034,
+      "y": 405,
+      "font": "C:/Windows/Fonts/msyhbd.ttc",
+      "size_pt": 56.25,
+      "color": "#ffffff"
+    }
+  ]
+}
